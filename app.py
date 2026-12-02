@@ -111,6 +111,7 @@ if st.session_state.page == "store":
                 st.caption("❄️ Winter" if p["season"] == "winter" else "☀️ Summer")
                 st.header(p["name"].split()[1])
                 st.subheader(p["name"])
+                st.image(p["image"], use_container_width=True)
                 st.write(f"**{get_price(idx)} EGP**" + (f"  (was {p['price']})" if idx == offer_idx else ""))
 
                 my_rate = st.session_state.ratings.get(idx, 0)
