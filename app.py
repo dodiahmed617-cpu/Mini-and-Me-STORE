@@ -6,7 +6,7 @@ st.set_page_config(page_title="Mini & Me - Store", layout="wide")
 
 # ===== Data =====
 products = [
-    {"name":"T-shirt 👕,"image":IMG_20261202_132120.jpg","price":250,"season":"summer","sizes":['S','XS','XXS','M','L','XL','2XL','3XL','4XL','5XL','6XL'],"colors":['Black','White','Red','Blue','Purple','Grey']},
+    {"name":"T-shirt 👕,"image":"IMG_20261202_132120.jpg","price":250,"season":"summer","sizes":['S','XS','XXS','M','L','XL','2XL','3XL','4XL','5XL','6XL'],"colors":['Black','White','Red','Blue','Purple','Grey']},
     {"name":"Shoes 👞","image":"IMG_20261202_131338.jpg","price":900,"season":"winter","sizes":['36','37','38','39','40','41','42','43','44','45'],"colors":['Black','White','Brown','Beige']},
     {"name":"Bag 👜","image":"IMG_20261202_131323.jpg","price":500,"season":"summer","sizes":['One size'],"colors":['Black','White','Brown','Beige']},
     {"name":"Dress 👗","image":"IMG_20261202_132324.jpg","price":1200,"season":"summer","sizes":['Long','Short'],"colors":['Black','White','Red','Blue','Purple','Grey']},
