@@ -28,7 +28,7 @@ products = [
     {"name":"Sunglasses 🕶️","image":"IMG_20261202_131101 - Copy.jpg","price":400,"season":"summer","sizes":['One size'],"colors":['Black','Brown']},
     {"name":"Eyeglasses 👓","image":"IMG_20261202_131034.jpg","price":600,"season":"summer","sizes":['One size'],"colors":['Black','Brown','Transparent']},
     {"name":"Swimming Goggles 🥽","image":"IMG_20261202_131049.jpg","price":300,"season":"summer","sizes":['Kids','Adult'],"colors":['Black','Blue','Pink']},
-    {"name":"Heels 👠","image":"IMG_20261202_131005.jpg","price":850","season":"summer","sizes":['36','37','38','39','40','41'],"colors":['Black','White','Red','Beige']},
+    {"name":"Heels 👠","image":"IMG_20261202_131005.jpg","price":850,"season":"summer","sizes":['36','37','38','39','40','41'],"colors":['Black','White','Red','Beige']},
     {"name":"Slippers 🩴","image":"IMG_20261202_131020.jpg","price":150,"season":"summer","sizes":['36','37','38','39','40','41','42'],"colors":['Black','White','Pink','Blue']},
     {"name":"Umbrella 🌂","image":"IMG_20261202_131410.jpg","price":250,"season":"winter","sizes":['One size'],"colors":['Black','Red','Blue','Pink']},
 ]
